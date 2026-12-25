@@ -1,4 +1,4 @@
-myglobalenv/
+.venv/
 __pycache__/
 *.__pyc
 db.sqlite3
