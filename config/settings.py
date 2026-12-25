@@ -35,6 +35,7 @@ CSRF_TRUSTED_ORIGINS = [
     'https://*.ngrok-free.dev',
     'https://*.ngrok-free.app',
     'https://*.onrender.com',
+    'https://*.vercel.app',
 ]
 
 ALLOWED_HOSTS = [
@@ -45,6 +46,7 @@ ALLOWED_HOSTS = [
     '.ngrok-free.app',                             # Au cas où ngrok change d'extension
     '192.168.1.113',
     '.onrender.com',
+    '.vercel.app',
 ]
 # Application definition
 
@@ -68,10 +70,16 @@ USE_L10N = True
 LANGUAGE_CODE = 'fr'
 
 # Liste des langues supportées par ton SaaS
-LANGUAGES = [
+"""LANGUAGES = [
     ('fr', _('French')),
     ('en', _('English')),
     ('es', _('Spanish')),
+]"""
+
+LANGUAGES = [
+    ('fr', 'Français'),
+    ('en', 'English'),
+    ('es', 'Español'),
 ]
 
 # Dossier où seront stockés les fichiers de traduction
